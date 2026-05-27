@@ -1,0 +1,34 @@
+-----------------------------------------------------------------------------------------------------------------------
+
+*INSTRUCCIONES DE USO:
+
+1. CREAR UN SERVIDOR EN DISCORD DE USO DEDICADO UNICAMENTE PARA EL PRESENTE SCAM.
+
+2. Crear en el servidor un canal PRIVADO (esto es muy importante para que se mantenga segura tu info) llamado 
+"INFO" (donde recibirás la info).
+
+3. En la seccion de "Configuración" del canal, ir a "integraciones", crear un bot y copiar el token (webhook)
+para anexarlo al archivo.
+
+4. EL WEBHOOK PARA RECIBIR LA INFO EN DISCORD SE CONFIGURA EN "info.js", y las alertas en el archivo "alertas.js" 
+    
+	*Para la info: se configura el token correspondiente al canal de Discord donde se recibirá la info. 
+	El archivo a modificar es el siguiente:
+
+		-info.js
+
+En el archivo estará marcada la sección a editar con una etiqueta "// AQUI VA EL TOKEN DEL WEBHOOK DE DISCORD, 
+ENTRE LAS COMILLAS //", donde estará la seccion donde se añadira el Webhook.
+
+
+    *Para las alertas: en el archivo "alertas.js" se configura el BOT TOKEN junto con el CHAT ID (están para que 
+	lleguen a telegram)
+
+En cada archivo de configuración esta marcada la sección exacta donde se anexara el token webhook de discord y 
+el token bot y chat id en caso de telegram.
+
+5. ¡NO TOCAR NADA MÁS QUE LOS ARCHIVOS DE CONFIGURACIÓN PARA GARANTIZAR QUE FUNCIONE AL 100% SIEMPRE!
+
+
+                                  ♛ Telegram: https://t.me/morph3ush4ck ♛
+-------------------------------------------------------------------------------------------------------------------------
